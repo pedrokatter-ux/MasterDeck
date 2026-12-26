@@ -1,0 +1,25 @@
+{
+  "name": "Master Deck — Trívia",
+  "short_name": "Master Deck",
+  "description": "Jogo de perguntas e respostas sem tabuleiro (504 cartas, sem rebote e sem Hat-Trick).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
